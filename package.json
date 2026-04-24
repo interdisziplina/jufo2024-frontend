@@ -26,7 +26,7 @@
 		"flowbite-svelte": "^0.44.24",
 		"flowbite-svelte-blocks": "^0.5.1",
 		"flowbite-svelte-icons": "^0.4.5",
-		"postcss": "^8.4.38",
+		"postcss": "^8.5.10",
 		"postcss-load-config": "^4.0.2",
 		"prettier": "^2.8.8",
 		"prettier-plugin-svelte": "^2.10.1",
